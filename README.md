@@ -1,0 +1,1 @@
+Distribuição oficial do Mudae Assistant. Este repositório contém apenas instaladores, pacotes de atualização e manifestos de release; o código-fonte não é publicado.
